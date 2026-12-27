@@ -53,6 +53,6 @@ function draw(){
  if(state!='play'){g.fillStyle='rgba(0,0,0,.6)';g.fillRect(0,180,640,110);g.fillStyle='#fff';g.font='28px sans-serif';
   g.fillText(state=='win'?'成功!Rで次のステージ':'見つかった…!Rでやり直し',130,245);}
 }
-(function loop(){update();draw();requestAnimationFrame(loop)})();
 init(1);
+(function loop(){update();draw();requestAnimationFrame(loop)})();
 </script></body></html>
